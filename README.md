@@ -2,7 +2,7 @@
 
 > ## Better Expert Rarity
 >
-> **49 487** views · **76 789** subs · **163 774** total installs · **1 556** favorites · **378** ratings
+> **49 491** views · **76 806** subs · **163 827** total installs · **1 557** favorites · **378** ratings
 >
 > [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2745251188) · [Repository](https://github.com/S-Pladison/Better-Expert-Rarity)
 
